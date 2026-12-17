@@ -1,3 +1,11 @@
 spring:
+  config:
+    import: optional:file:.env[.properties]
   application:
     name: learn
+  datasource:
+    trainingDB:
+      jdbc-url: ${TRAINING_DB_URL}
+      username: ${TRAINING_DB_USERNAME}
+      password: ${TRAINING_DB_PASSWORD}
+      driver-class-name: ${TRAINING_DB_DRIVER}
